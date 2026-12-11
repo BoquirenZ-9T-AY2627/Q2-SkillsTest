@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Skills Test</title>
+
+    <link rel="stylesheet" href="style.css">
+
+<!---Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+        <img src="logo.png" width="50">
+        <a class="navbar-brand" href="javascript:void(0)"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+            <a class="nav-link" href="index.html">Enroll Now</a>
+            </li>
+        </ul>
+        <form class="d-flex">
+            <input class="form-control me-2" type="text" placeholder="Search">
+            <button class="btn btn-primary" type="button">Search</button>
+        </form>
+        </div>
+    </div>
+</nav>
+
+
+<!-- Bg image -->
+<div class="bg-image">
+    <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/39cb6303-1179-4e51-ab0d-709f6ca658eb/DSC06616.jpg" class="opacity-75" width="1174" height="1500">
+    <div class="bg-text">   
+        <h1 class="bg-light">OBMC Student Enrollment Form</h1>
+        <p class="bg-light">Fill out this form to enroll for the following school year.</p>
+    </div>
+</div>
+
+<!-- Form -->
+    <div class="form container bg-light rounded p-5 m-5">
+        <form action="" method="post">
+
+            <h2 class="pb-3">Student Information</h2>
+
+            <div class="form-group">
+                <label for="form-name" class="form-label">First Name:</label> 
+                <input type="text" name="username" id="form-name" class="textinput form-control" placeholder="Enter your first name"> 
+            </div>
+
+            <div class="form-group">
+                <label for="form-lname" class="form-label">Last Name:</label> 
+                <input type="lname" name="lname" id="form-email"class="textinput form-control" placeholder="Enter your last name"> 
+            </div>
+
+            <div class="form-group">
+                <label for="form-bday" class="form-label">Birthday</label> 
+                <input type="bday" name="bday" id="form-bday"class="textinput form-control" placeholder="dd/mm/yy"> 
+            </div>
+
+            <label for="gender">Gender:</label>
+            <select name="gender" id="gender" class="form-select">
+                <option>Male</option>
+                <option>Female</option>
+            </select> 
+        
+            <label for="grade">Grade Level:</label>
+            <select name="grade" id="grade" class="form-select">
+                <option>CASA</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+            </select> 
+
+            <h2 class="p-3">Contact Information</h2>
+
+            
+            <div class="form-group">
+                <label for="form-name" class="form-label">Email Address:</label> 
+                <input type="text" name="address" id="form-name" class="textinput form-control" placeholder="student@example.com"> 
+            </div>
+
+            <div class="form-group">
+                <label for="form-cnnumber" class="form-label">Last Name:</label> 
+                <input type="text" name="cnnumber" id="form-email"class="textinput form-control" placeholder="0912-345-6789"> 
+            </div>
+
+            <h2 class="p-3">Other Information</h2>
+
+            <fieldset id="MOL">
+                <legend>Mode of Learning:</legend>
+                <div class="form-check">
+                    <label class="form-check-label">
+                        <input type="radio" name="mol" value="Online" class="form-check-input"> Online
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <label class="form-check-label">
+                        <input type="radio" name="mol" value="Face-to-Face" class="form-check-input"> Face-to-Face
+                    </label>
+                </div>
+
+            <fieldset id="features">
+                <label><input type="checkbox" class="m-3" name="confirm" value="confirm">I confirm that the information provided is true and complete.</label>
+            </fieldset>
+
+            <button type="button" class="btn btn-dark mt-5">
+                Submit
+            </button>
+        </form>  
+    </div>
+
+
+<!-- Footer -->
+<footer class="container-fluid bg-dark mt-auto mb-0">
+    <p class="text-light text-center">
+        Zeth Boquiren 9-Topaz // © 2026 O.B. Montessori Center. All Rights Reserved.
+    </p>
+</footer>
+    
+</body>
+</html>
